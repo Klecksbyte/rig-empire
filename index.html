@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rig Empire</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700&subset=cyrillic&display=swap" rel="stylesheet">
+<style>@font-face{font-family:"Chakra Petch";font-weight:100 900;font-display:swap;src:url(font-head.woff) format("woff")}@font-face{font-family:"Nunito Sans";font-weight:100 900;font-display:swap;src:url(font-body.woff) format("woff")}
+.netbuild [data-i=shopTest],.netbuild [data-i=hPerm],.netbuild #perm,.netbuild [data-i=hPacks],.netbuild #packs{display:none!important}</style>
 <style>
 /* VOICE: verspieltes, aber ernsthaftes Aufbauspiel
    IDEA: ein Mining-Rig im Serverkeller, mit Stromzähler und Kurstafel
@@ -1458,6 +1458,18 @@ acc_link:'連結 Google',acc_link_d:'換手機時進度不會遺失。在新裝�
 name_b:'你的名字會顯示在全球排行榜上。3 到 16 個字元：字母、數字、_ 和 -。',name_err:'請使用 3 到 16 個字元：字母、數字、_ 或 -。',save_btn:'儲存',cloud_t:'找到存檔',
 cloud_b:'你的帳號有一個雲端存檔（型號 {0}，{1} 水晶）。要載入到這台裝置嗎？這台裝置上的進度將被取代。',cloud_load:'載入雲端存檔',cloud_keep:'保留目前',
 rank_live:'與全球真實玩家的即時排行榜。比賽依 UTC 時間進行。',rank_loading:'正在連線到伺服器…',rank_empty:'還沒有紀錄。來當第一名吧！',link_ok:'Google 帳號已連結。你的進度很安全。',link_err:'連結 Google 失敗。請稍後再試。'});
+Object.assign(I18N.de,{del_btn:'Löschen',del_d:'Konto und Spielstand endgültig löschen',del_t:'Wirklich alles löschen?',del_b:'Dein Spielstand in der Cloud, deine Ranglisten-Einträge und dein Konto werden endgültig gelöscht. Auch der Spielstand auf diesem Gerät wird zurückgesetzt. Das lässt sich nicht rückgängig machen.',del_yes:'Endgültig löschen',del_err:'Löschen hat nicht geklappt. Bitte später erneut versuchen.'});
+Object.assign(I18N.en,{del_btn:'Delete',del_d:'Permanently delete account and progress',del_t:'Really delete everything?',del_b:'Your cloud save, your ranking entries and your account will be permanently deleted. The progress on this device will be reset too. This cannot be undone.',del_yes:'Delete permanently',del_err:'Deleting didn’t work. Please try again later.'});
+Object.assign(I18N.es,{del_btn:'Eliminar',del_d:'Eliminar para siempre la cuenta y el progreso',del_t:'¿Eliminar todo de verdad?',del_b:'Se eliminarán para siempre tu partida en la nube, tus entradas del ranking y tu cuenta. El progreso de este dispositivo también se reiniciará. No se puede deshacer.',del_yes:'Eliminar para siempre',del_err:'No se pudo eliminar. Inténtalo más tarde.'});
+Object.assign(I18N.fr,{del_btn:'Supprimer',del_d:'Supprimer définitivement le compte et la progression',del_t:'Vraiment tout supprimer ?',del_b:'Votre sauvegarde cloud, vos entrées au classement et votre compte seront définitivement supprimés. La progression sur cet appareil sera aussi réinitialisée. Action irréversible.',del_yes:'Supprimer définitivement',del_err:'La suppression a échoué. Réessayez plus tard.'});
+Object.assign(I18N.pt,{del_btn:'Excluir',del_d:'Excluir conta e progresso para sempre',del_t:'Excluir tudo mesmo?',del_b:'Seu jogo salvo na nuvem, suas entradas no ranking e sua conta serão excluídos para sempre. O progresso neste aparelho também será zerado. Não dá para desfazer.',del_yes:'Excluir para sempre',del_err:'Não foi possível excluir. Tente de novo mais tarde.'});
+Object.assign(I18N.tr,{del_btn:'Sil',del_d:'Hesabı ve ilerlemeyi kalıcı olarak sil',del_t:'Her şey gerçekten silinsin mi?',del_b:'Bulut kaydın, sıralama kayıtların ve hesabın kalıcı olarak silinecek. Bu cihazdaki ilerleme de sıfırlanacak. Bu işlem geri alınamaz.',del_yes:'Kalıcı olarak sil',del_err:'Silme işlemi başarısız oldu. Lütfen daha sonra tekrar dene.'});
+Object.assign(I18N.id,{del_btn:'Hapus',del_d:'Hapus akun dan progres secara permanen',del_t:'Yakin hapus semuanya?',del_b:'Simpanan cloud, entri peringkat, dan akunmu akan dihapus permanen. Progres di perangkat ini juga direset. Tindakan ini tidak bisa dibatalkan.',del_yes:'Hapus permanen',del_err:'Gagal menghapus. Coba lagi nanti.'});
+Object.assign(I18N.ru,{del_btn:'Удалить',del_d:'Навсегда удалить аккаунт и прогресс',del_t:'Точно удалить всё?',del_b:'Облачное сохранение, записи в рейтинге и аккаунт будут удалены навсегда. Прогресс на этом устройстве тоже будет сброшен. Отменить это нельзя.',del_yes:'Удалить навсегда',del_err:'Не удалось удалить. Попробуйте позже.'});
+Object.assign(I18N.ja,{del_btn:'削除',del_d:'アカウントと進行状況を完全に削除',del_t:'本当にすべて削除しますか？',del_b:'クラウドのセーブデータ、ランキングの記録、アカウントが完全に削除されます。この端末の進行状況もリセットされます。元に戻せません。',del_yes:'完全に削除',del_err:'削除できませんでした。後でもう一度お試しください。'});
+Object.assign(I18N.ko,{del_btn:'삭제',del_d:'계정과 진행 상황 영구 삭제',del_t:'정말 모두 삭제할까요?',del_b:'클라우드 저장 데이터, 랭킹 기록, 계정이 영구 삭제돼요. 이 기기의 진행 상황도 초기화돼요. 되돌릴 수 없어요.',del_yes:'영구 삭제',del_err:'삭제하지 못했어요. 나중에 다시 시도해 주세요.'});
+Object.assign(I18N.zh,{del_btn:'删除',del_d:'永久删除账号和进度',del_t:'确定删除全部内容？',del_b:'你的云存档、排行榜记录和账号将被永久删除。本设备上的进度也会被重置。此操作无法撤销。',del_yes:'永久删除',del_err:'删除失败。请稍后再试。'});
+Object.assign(I18N.zt,{del_btn:'刪除',del_d:'永久刪除帳號和進度',del_t:'確定刪除全部內容？',del_b:'你的雲端存檔、排行榜紀錄和帳號將被永久刪除。這台裝置上的進度也會被重設。此動作無法復原。',del_yes:'永久刪除',del_err:'刪除失敗。請稍後再試。'});
 
 {
 const $=i=>document.getElementById(i);
@@ -1736,6 +1748,7 @@ function askName(then){
 function resolvePending(){const n=RN();if(!n||!S.pend.length)return;
   for(const pd of [...S.pend])n.rankOf(pd.rid,pd.pts).then(pos=>{const P=POTS.find(x=>x.id===pd.pid),win=pos===1?P.prz[0]:pos<=3?P.prz[1]:pos<=10?P.prz[2]:0;
     S.pend=S.pend.filter(x=>x.rid!==pd.rid);S.kr+=win;save();dialog(T('pot_end',T(P.k)),T(win?'pot_res_win':'pot_res',pos,win))}).catch(e=>console.warn(e))}
+if(NETBUILD)document.body.classList.add('netbuild');
 window.REG={
   netStatus(st,info){NETST={st,info};if(st!=='off'){if(!S.name)askName();resolvePending();refreshRanks(true)}if(!$('settings').hidden)renderSettings();if(tab==='pot')renderPots()},
   cloudSave(c){if(!c||!c.save){pushCloud(true);return}let cs;try{cs=JSON.parse(c.save)}catch(e){return}
@@ -1832,7 +1845,8 @@ function renderSettings(){
   <div class="setrow"><span>${T('vibration')}</span><button class="sw2" data-set="vib" aria-pressed="${S.vib}"><i></i><span>${T(S.vib?'on':'off')}</span></button></div>
   ${NETBUILD?`<h3>${T('acc')}</h3><p class="note" style="margin:0 0 6px">${NETST.st==='google'?T('acc_google',NETST.info):NETST.st==='anon'?T('acc_anon'):NETST.st==='wait'?T('rank_loading'):T('acc_off')}</p>
   ${NETST.st==='anon'||NETST.st==='google'?`<div class="setrow"><span>${T('name')}: <b style="font-family:inherit">${S.name?S.name.replace(/</g,'&lt;'):'–'}</b></span><button class="btn alt" data-rename="1">${T('name_change')}</button></div>`:''}
-  ${NETST.st==='anon'?`<div class="setrow"><span>${T('acc_link_d')}</span><button class="btn" data-google="1">${T('acc_link')}</button></div>`:''}`:''}
+  ${NETST.st==='anon'?`<div class="setrow"><span>${T('acc_link_d')}</span><button class="btn" data-google="1">${T('acc_link')}</button></div>`:''}
+  ${NETST.st==='anon'||NETST.st==='google'?`<div class="setrow"><span>${T('del_d')}</span><button class="btn alt" data-delacc="1" style="color:var(--down)">${T('del_btn')}</button></div>`:''}`:''}
   <h3>${T('help')}</h3>
   <div class="setrow"><span>${T('tut_again_d')}</span><button class="btn alt" data-tutagain="1">${T('tut_again')}</button></div>
   <p class="note">${T('set_note')}</p>`;
@@ -2049,6 +2063,7 @@ document.addEventListener('click',e=>{
   if(d.set){S[d.set]=!S[d.set];save();renderSettings();if(d.set==='sound'&&S.sound)sfx('coin');if(d.set==='vib')buzz(40);return}
   if(d.rename){askName(()=>renderSettings());return}
   if(d.google){RN()&&RN().google();return}
+  if(d.delacc){$('settings').hidden=true;dialog(T('del_t'),T('del_b'),[[T('del_yes'),()=>{const n=RN();if(!n)return;leaving=true;n.deleteAll(POTS.map(P=>rid(P))).then(()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()}).catch(e=>{console.warn(e);leaving=false;toast(T('del_err'),'bad')})}],[T('cancel'),null]]);return}
   if(d.tutagain){S.tut=0;save();$('settings').hidden=true;tutShow();return}
   if(b.id==='ocBtn'){if(!ocOn()&&S.ocReady<=Date.now()&&!S.cut){S.ocUntil=Date.now()+6e4;S.ocReady=Date.now()+66e4;S.stats.oc++;sfx('oc');buzz([60,40,60]);burst(14);toast(T('oc_toast'))}save();renderLive();return}
   if(d.rig!==undefined){S.cur=+d.rig;save();all();return}
@@ -2119,6 +2134,13 @@ try{
     submit:(rid,pts,name)=>F.setDoc(F.doc(db,'rounds',rid,'entries',api.user.uid),{name:String(name||'Miner').slice(0,16),pts:Math.floor(pts),updatedAt:F.serverTimestamp()}),
     top:async rid=>{const s=await F.getDocs(F.query(entries(rid),F.orderBy('pts','desc'),F.limit(10)));return s.docs.map(d=>({uid:d.id,...d.data()}))},
     rankOf:async(rid,pts)=>{const c=await F.getCountFromServer(F.query(entries(rid),F.where('pts','>',Math.floor(pts))));return c.data().count+1},
+    async deleteAll(rids){
+      const uid=api.user.uid;
+      await F.deleteDoc(F.doc(db,'saves',uid)).catch(e=>console.warn(e));
+      for(const rid of rids)await F.deleteDoc(F.doc(db,'rounds',rid,'entries',uid)).catch(e=>console.warn(e));
+      try{await A.deleteUser(auth.currentUser)}
+      catch(e){if(e.code==='auth/requires-recent-login'){await A.reauthenticateWithPopup(auth.currentUser,gp);await A.deleteUser(auth.currentUser)}else throw e}
+    },
     async google(){
       try{const r=await A.linkWithPopup(auth.currentUser,gp);await r.user.reload();G.netStatus('google',r.user.email||'');G.toastKey('link_ok','gold')}
       catch(e){
